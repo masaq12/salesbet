@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalesBets - Platform Index</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+        
+        .section {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid #334155;
+        }
+        
+        .section h2 {
+            color: #6366f1;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+        
+        .link-card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: all 0.3s;
+            text-decoration: none;
+            color: #f8fafc;
+            display: block;
+        }
+        
+        .link-card:hover {
+            transform: translateY(-5px);
+            border-color: #6366f1;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);
+        }
+        
+        .link-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #6366f1;
+        }
+        
+        .link-card p {
+            color: #cbd5e1;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+        
+        .link-url {
+            font-size: 12px;
+            color: #94a3b8;
+            font-family: monospace;
+        }
+        
+        .credentials {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            margin-top: 20px;
+        }
+        
+        .credentials h3 {
+            color: #10b981;
+            margin-bottom: 10px;
+        }
+        
+        .credentials code {
+            background: #1e293b;
+            padding: 4px 8px;
+            border-radius: 4px;
+            color: #ec4899;
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        
+        .status.ready {
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+        }
+        
+        .docs-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .doc-link {
+            background: linear-gradient(135deg, #6366f1, #4f46e5);
+            padding: 12px 24px;
+            border-radius: 8px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .doc-link:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 SalesBets Platform</h1>
+            <p>Complete No-Loss Betting Platform - All Features Ready</p>
+        </div>
+        
+        <!-- Quick Access -->
+        <div class="section">
+            <h2>🚀 Quick Access</h2>
+            <div class="links-grid">
+                <a href="login.php" class="link-card">
+                    <h3>🔐 Login</h3>
+                    <p>Access your account</p>
+                    <div class="link-url">login.php</div>
+                </a>
+                
+                <a href="register.php" class="link-card">
+                    <h3>📝 Register</h3>
+                    <p>Create new account ($1000 starting balance)</p>
+                    <div class="link-url">register.php</div>
+                </a>
+                
+                <a href="user/dashboard.php" class="link-card">
+                    <h3>📊 User Dashboard</h3>
+                    <p>Main user interface</p>
+                    <div class="link-url">user/dashboard.php</div>
+                </a>
+                
+                <a href="admin/dashboard.php" class="link-card">
+                    <h3>⚙️ Admin Panel</h3>
+                    <p>Platform management</p>
+                    <div class="link-url">admin/dashboard.php</div>
+                </a>
+            </div>
+            
+            <div class="credentials">
+                <h3>🔑 Default Admin Credentials</h3>
+                <p>
+                    <strong>Username:</strong> <code>admin</code> | 
+                    <strong>Password:</strong> <code>admin123</code>
+                </p>
+            </div>
+        </div>
+        
+        <!-- User Features -->
+        <div class="section">
+            <h2>👤 User Features <span class="status ready">✓ All Ready</span></h2>
+            <div class="links-grid">
+                <a href="user/dashboard.php" class="link-card">
+                    <h3>📊 Dashboard</h3>
+                    <p>Overview, stats, recent activity</p>
+                    <div class="link-url">user/dashboard.php</div>
+                </a>
+                
+                <a href="user/teams.php" class="link-card">
+                    <h3>🏆 Teams</h3>
+                    <p>Browse and follow teams</p>
+                    <div class="link-url">user/teams.php</div>
+                </a>
+                
+                <a href="user/team-profile.php" class="link-card">
+                    <h3>📺 Team Profile</h3>
+                    <p>Team details, live stream, chat</p>
+                    <div class="link-url">user/team-profile.php?id=1</div>
+                </a>
+                
+                <a href="user/leaderboards.php" class="link-card">
+                    <h3>🏅 Leaderboards</h3>
+                    <p>Top users, teams, recent winners</p>
+                    <div class="link-url">user/leaderboards.php</div>
+                </a>
+                
+                <a href="user/bet.php" class="link-card">
+                    <h3>🎯 Place Bet</h3>
+                    <p>No-loss betting interface</p>
+                    <div class="link-url">user/bet.php?team_id=1</div>
+                </a>
+                
+                <a href="user/my-bets.php" class="link-card">
+                    <h3>📋 My Bets</h3>
+                    <p>Bet history and status</p>
+                    <div class="link-url">user/my-bets.php</div>
+                </a>
+                
+                <a href="user/deposit.php" class="link-card">
+                    <h3>💳 Deposit</h3>
+                    <p>Add funds to account</p>
+                    <div class="link-url">user/deposit.php</div>
+                </a>
+                
+                <a href="user/withdraw.php" class="link-card">
+                    <h3>💰 Withdraw</h3>
+                    <p>Request withdrawals</p>
+                    <div class="link-url">user/withdraw.php</div>
+                </a>
+                
+                <a href="user/transactions.php" class="link-card">
+                    <h3>📜 Transactions</h3>
+                    <p>Complete financial history</p>
+                    <div class="link-url">user/transactions.php</div>
+                </a>
+                
+                <a href="user/notifications.php" class="link-card">
+                    <h3>🔔 Notifications</h3>
+                    <p>Notification center</p>
+                    <div class="link-url">user/notifications.php</div>
+                </a>
+                
+                <a href="user/profile.php" class="link-card">
+                    <h3>👤 Profile</h3>
+                    <p>Account settings and stats</p>
+                    <div class="link-url">user/profile.php</div>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Admin Features -->
+        <div class="section">
+            <h2>⚙️ Admin Features <span class="status ready">✓ All Ready</span></h2>
+            <div class="links-grid">
+                <a href="admin/dashboard.php" class="link-card">
+                    <h3>📊 Dashboard</h3>
+                    <p>Platform overview and stats</p>
+                    <div class="link-url">admin/dashboard.php</div>
+                </a>
+                
+                <a href="admin/users.php" class="link-card">
+                    <h3>👥 Users</h3>
+                    <p>User management</p>
+                    <div class="link-url">admin/users.php</div>
+                </a>
+                
+                <a href="admin/teams.php" class="link-card">
+                    <h3>🏆 Teams</h3>
+                    <p>Team management</p>
+                    <div class="link-url">admin/teams.php</div>
+                </a>
+                
+                <a href="admin/bets.php" class="link-card">
+                    <h3>🎯 Bets</h3>
+                    <p>Process bet results</p>
+                    <div class="link-url">admin/bets.php</div>
+                </a>
+                
+                <a href="admin/deposits.php" class="link-card">
+                    <h3>💳 Deposits</h3>
+                    <p>Approve deposit requests</p>
+                    <div class="link-url">admin/deposits.php</div>
+                </a>
+                
+                <a href="admin/transactions.php" class="link-card">
+                    <h3>📜 Transactions</h3>
+                    <p>All platform transactions</p>
+                    <div class="link-url">admin/transactions.php</div>
+                </a>
+                
+                <a href="admin/embeds.php" class="link-card">
+                    <h3>📺 Embeds</h3>
+                    <p>Manage live streams</p>
+                    <div class="link-url">admin/embeds.php</div>
+                </a>
+                
+                <a href="admin/settings.php" class="link-card">
+                    <h3>⚙️ Settings</h3>
+                    <p>Platform configuration</p>
+                    <div class="link-url">admin/settings.php</div>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Documentation -->
+        <div class="section">
+            <h2>📚 Documentation</h2>
+            <p style="margin-bottom: 20px; color: #cbd5e1;">Complete guides for installation, features, and usage</p>
+            <div class="docs-links">
+                <a href="QUICKSTART.md" class="doc-link">🚀 Quick Start (5 min setup)</a>
+                <a href="README.md" class="doc-link">📖 Full Documentation</a>
+                <a href="FEATURES.md" class="doc-link">✨ Feature List</a>
+                <a href="CHANGELOG.md" class="doc-link">📝 What's Included</a>
+                <a href="database.sql" class="doc-link">🗄️ Database Structure</a>
+            </div>
+        </div>
+        
+        <!-- Installation -->
+        <div class="section">
+            <h2>🛠️ Installation Status</h2>
+            <div class="credentials">
+                <h3>✅ Setup Checklist</h3>
+                <ol style="line-height: 2; color: #cbd5e1; margin-left: 20px;">
+                    <li>📁 Place files in <code>htdocs/salesbit/</code></li>
+                    <li>🚀 Start Apache and MySQL in XAMPP</li>
+                    <li>🗄️ Import <code>database.sql</code> in phpMyAdmin</li>
+                    <li>🔐 Login with admin credentials</li>
+                    <li>🎉 Start using the platform!</li>
+                </ol>
+                <p style="margin-top: 15px; color: #10b981; font-weight: 600;">
+                    ⚡ Takes only 5 minutes! See QUICKSTART.md for details.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Features Highlight -->
+        <div class="section">
+            <h2>⭐ Key Features</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
+                <div style="background: #0f172a; padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">🎯</div>
+                    <h3 style="color: #6366f1; margin-bottom: 8px;">No-Loss Betting</h3>
+                    <p style="color: #cbd5e1; font-size: 14px;">Users never lose their stake - only win rewards!</p>
+                </div>
+                
+                <div style="background: #0f172a; padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">📺</div>
+                    <h3 style="color: #6366f1; margin-bottom: 8px;">Live Streaming</h3>
+                    <p style="color: #cbd5e1; font-size: 14px;">Integrated YouTube/Twitch live streams</p>
+                </div>
+                
+                <div style="background: #0f172a; padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">🏆</div>
+                    <h3 style="color: #6366f1; margin-bottom: 8px;">Leaderboards</h3>
+                    <p style="color: #cbd5e1; font-size: 14px;">Rankings for users, teams, and winners</p>
+                </div>
+                
+                <div style="background: #0f172a; padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">⚙️</div>
+                    <h3 style="color: #6366f1; margin-bottom: 8px;">Complete Admin</h3>
+                    <p style="color: #cbd5e1; font-size: 14px;">Full control panel for platform management</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div style="text-align: center; margin-top: 60px; padding: 30px; background: #1e293b; border-radius: 16px; border: 1px solid #334155;">
+            <h2 style="color: #6366f1; margin-bottom: 15px;">🎉 Ready to Launch!</h2>
+            <p style="color: #cbd5e1; font-size: 16px; margin-bottom: 20px;">
+                All features are fully functional and ready to use.
+            </p>
+            <p style="color: #94a3b8; font-size: 14px;">
+                Built with ❤️ using PHP, MySQL, HTML, CSS, and JavaScript
+            </p>
+        </div>
+    </div>
+</body>
+</html>
